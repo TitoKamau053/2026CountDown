@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Optional: Smooth background for your glass effects */
+body {
+  margin: 0;
+  background-color: #000;
+  overflow-x: hidden;
+}
